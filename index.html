@@ -1,100 +1,101 @@
----
-layout: default-en
----
-<section class="blurb">
-  <p class="summary">I have a background in maths and physics, an interest in emerging tech and a lot of enthusiasm for learning.</p>
-  <!-- <p class="summary"> Photography, going to meetups, getting involved with diversity in tech initiatives.</p>
-  <p>You can often find me on <a href="{{https://www.twitter.com/Sareh88}}">Twitter</a>.</p> -->
-</section>
-<section class="skills">
-  <h2 class="section-title">Skills</h2>
-  <p class="summary">Here's some of the tech I use for my projects. To see how and why I've used them, have a look at my <a href="/en/projects">projects page</a>.</p>
-  <div class="img-full-width"><img src="/images/sarehsskills.png" alt="Logos of HTML5 JavaScript Sass CSS3 Bower Grunt Gulp Github Trello Bootstrap Foundation AngularJS NodeJS MongoDB Express Heroku Amazon Web Services Ruby Sinatra Rails PostgreSQL"></div>
-</section>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sareh's World | Sareh Heidari — London-based artist and senior software engineer</title>
+  <meta name="description" content="London-based artist, cultural arts events creator and senior software engineer with over a decade of experience across media, health technology and hospitality.">
+  <meta name="author" content="Sareh Heidari">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#6b0f24">
+  <link rel="icon" type="image/svg+xml" href="images/logo.svg">
+  <link rel="apple-touch-icon" href="https://sarehs.world/images/apple-touch-icon.png">
+  <link rel="canonical" href="https://sarehs.world/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Sareh's World">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:title" content="Sareh's World">
+  <meta property="og:description" content="London-based artist, cultural arts events creator and senior software engineer with over a decade of experience across media, health technology and hospitality.">
+  <meta property="og:url" content="https://sarehs.world/">
+  <meta property="og:image" content="https://sarehs.world/images/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Sareh's World: the Sareh logo in burgundy on aged parchment.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Sareh's World">
+  <meta name="twitter:description" content="London-based artist, cultural arts events creator and senior software engineer with over a decade of experience across media, health technology and hospitality.">
+  <meta name="twitter:image" content="https://sarehs.world/images/og-image.png">
+  <meta name="twitter:image:alt" content="Sareh's World: the Sareh logo in burgundy on aged parchment.">
+  <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://sarehs.world/#website",
+        "url": "https://sarehs.world/",
+        "name": "Sareh's World",
+        "inLanguage": "en-GB",
+        "publisher": { "@id": "https://sarehs.world/#sareh" }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://sarehs.world/#sareh",
+        "name": "Sareh Heidari",
+        "url": "https://sarehs.world/",
+        "image": "https://sarehs.world/images/og-image.png",
+        "email": "mailto:hello@sarehs.world",
+        "jobTitle": "Senior Software Engineer, Artist, and Cultural Arts Events Creator",
+        "description": "London-based artist, cultural arts events creator and senior software engineer with over a decade of experience across media, health technology and hospitality. Her work draws on the traditional arts of South West Asia, especially Nastaliq calligraphy.",
+        "knowsAbout": ["Traditional arts", "South West Asian arts", "Iranian arts", "Persian calligraphy", "Iranian culture", "Kurdish culture", "Cultural event organising", "Volunteering", "Software engineering"],
+        "sameAs": [
+          "https://instagram.com/sarehs.world",
+          "https://linkedin.com/in/sarehheidari",
+          "https://bsky.app/profile/sareh88.bsky.social"
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <main id="main">
+    <header class="hero">
+      <img src="images/logo.svg" alt="Sareh's logo: the name Sareh in Persian calligraphy" width="120" height="177">
+      <h1>Sareh's World</h1>
+      <p class="nastaliq" lang="fa" dir="rtl">دنیای ساره</p>
+      <p class="tagline">Sareh Heidari is a London-based artist, cultural arts events creator and senior software engineer. Her work draws on the traditional arts of South West Asia, especially Nastaliq calligraphy.</p>
+    </header>
 
-<section class="interests">
-  <h2 class="section-title">Recent Interests</h2>
-  <p class="summary">Here are some of the meetups, events and conferences I've attended over the past few months.</p>
-  <ul class="interests-list">
-  {% for interest in site.data.recent-interests-en %}
-      <li class="interest-item">
-        <p class="interest-img-box vert-align-helper"><img src="{{ interest.image }}" alt="{{ interest.alt }}" class="interest-img"></p>
-        <p class="interest-name">{{ interest.name }}</p>
-        <p>{{ interest.content }}</p>
-      </li>
-  {% endfor %}
-  </ul>
-</section>
+    <section aria-labelledby="together">
+      <h2 id="together">Bringing people together</h2>
+      <p>Belonging is a recurring theme in Sareh's art. Drawing on influences from cultures around the world, her work explores what it means to be treated as an outsider and repeatedly have to justify one's place in the only home one has ever known.</p>
+      <p>Through cultural arts events, Sareh brings people together around art, heritage and shared stories.</p>
+    </section>
 
-<section class="interests">
-  <h2 class="section-title">Upcoming</h2>
-  <p class="summary">Here's a mix of projects, conferences and tech community groups that I'll be busy with in the next year or so. </p>
-  <ul class="interests-list">
-  {% for interest in site.data.upcoming-projects-en %}
-      <li class="interest-item">
-        <p class="interest-img-box vert-align-helper"><img src="{{ interest.image }}" alt="{{ interest.alt }}" class="interest-img"></p>
-        <p class="interest-name">{{ interest.name }}</p>
-        <p>{{ interest.content }}</p>
-      </li>
-  {% endfor %}
-  </ul>
-</section>
-<!-- <section>
-  <h2>Projects</h2>
-  <div class="projects-box">
-    <div class="project">
-      <h3>Portal</h3>
-      <p class="project-tagline"></p>
-      <p class="project-description"></p>
-      <a href="">Read my blog post</a>
-      <a href="">See code on Github</a>
-    </div>
-  </div>
-</section> -->
-<!-- <div class="home">
-  <h1 class="section-heading page-heading">Posts</h1>
-  <ul class="post-list">
-    {% for post in site.posts %}
-      <li>
-        <span class="post-meta">{{ post.date | date: "%b %-d, %Y" }}</span>
-        <h2>
-          <a class="post-link" href="{{ post.url | prepend: site.baseurl }}">{{ post.title }}</a>
-        </h2>
-      </li>
-    {% endfor %}
-  </ul>
-  <p class="rss-subscribe">subscribe <a href="{{ "/feed.xml" | prepend: site.baseurl }}">via RSS</a></p>
-</div> -->
-<!-- <section class="about">
-  <h2 class="section-title">About Me</h2>
-  <p class=""></p>
-</section>
+    <section aria-labelledby="more">
+      <h2 id="more">Beyond the arts</h2>
+      <h3 id="volunteering">Volunteering</h3>
+      <h4 id="crisis-at-christmas">Crisis at Christmas</h4>
+      <p>I have served as a General Volunteer, Key Volunteer and Guest Welfare Coordinator. In 2026, I am also an Art Facilitator, helping guests at Crisis at Christmas centres make and decorate fleece hand warmers through creative arts activities.</p>
+      <h4 id="anthony-nolan">Anthony Nolan</h4>
+      <p>I have also volunteered with Anthony Nolan.</p>
+      <h4 id="ucl-donation-day">UCL Donation Day</h4>
+      <p>As a postgraduate student at UCL, I founded UCL Donation Day.</p>
+      <h3 id="software-engineering">Software engineering</h3>
+      <p>Sareh has more than ten years of experience across media, health technology and hospitality. She builds for the web with care for the people who use it.</p>
+    </section>
+  </main>
 
-<section class="projects">
-  <h2 class="section-title">Projects</h2>
-  {% for project in site.data.projects %}
-    <article class="indexed-project">
-      <header class="indexed-project-header">
-        <a href="{{ project.link_en | prepend: site.baseurl }}"><h3 class="indexed-project-title">{{ project.title }}</h3></a>
-      </header>
-      <p class="indexed-project-tagline">
-        {{ project.tagline }}
-      </p>
-      <img class="indexed-project-image" src="{{ project.image }}" alt="screenshot of {{ project.title }} project">
-      <p class="indexed-project-tagline">{{ project.tagline }}</p>
-      {% if project.blog_url %}<a class="button" href="{{ project.blog_url | prepend: site.baseurl }}">Read my blog post</a>{% endif %}
-      {% if project.url %}<a class="button project-url" href="{{ project.url | prepend: site.baseurl }}">{{ project.url_text }}</a>{% endif %}
-      {% if project.github_url %}<a class="button" href="{{ project.github_url }}">View the code on Github</a>{% endif %}
-    </article>
-  {% endfor %}
-</section>
-
-<section class="posts">
-  <h2 class="section-title">Blog</h2>
-  <h3>Latest Posts</h3>
-</section> -->
-
-<!-- <section class="contact">
-  <h2 class="section-title">Contact</h2>
-  {% include social-media-links.html %}
-</section> -->
+  <footer>
+    <p>Get in touch: <a href="mailto:hello@sarehs.world">hello@sarehs.world</a></p>
+    <nav aria-label="Social media">
+      <a href="https://instagram.com/sarehs.world" rel="me noopener">Instagram</a>
+      <a href="https://linkedin.com/in/sarehheidari" rel="me noopener">LinkedIn</a>
+      <a href="https://bsky.app/profile/sareh88.bsky.social" rel="me noopener">Bluesky</a>
+    </nav>
+  </footer>
+</body>
+</html>
