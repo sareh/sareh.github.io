@@ -1,0 +1,12 @@
+{
+  "name": "sarehs-world",
+  "private": true,
+  "scripts": {
+    "build": "mkdir -p _site/zagros-daf-ensemble && cp -R CNAME LICENSE README.md robots.txt fonts images _site/ && html-minifier-terser --collapse-whitespace --conservative-collapse --remove-comments --minify-css true --output _site/index.html index.html && html-minifier-terser --collapse-whitespace --conservative-collapse --remove-comments --minify-css true --output _site/zagros-daf-ensemble/index.html zagros-daf-ensemble/index.html",
+    "test:e2e": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.1",
+    "html-minifier-terser": "7.2.0"
+  }
+}
